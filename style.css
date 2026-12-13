@@ -416,6 +416,18 @@ h2 em {
   text-transform: uppercase;
 }
 
+/* Werkstatt: nur ein Platzhalter, solange die Fotos in Arbeit sind */
+.workshop-grid.workshop-grid--single {
+  grid-template-columns: 1fr;
+  max-width: 640px;
+}
+
+@media (min-width: 901px) {
+  .workshop-grid--single .workshop-placeholder {
+    height: 240px;
+  }
+}
+
 /* KONTAKT */
 
 .contact {
