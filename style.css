@@ -2431,6 +2431,14 @@ footer p {
   color: var(--muted, #716e62);
   line-height: 1.9;
 }
+.category-intro .photos-soon {
+  margin-top: 14px;
+  font-size: 11px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  line-height: 1.4;
+  color: var(--wood, #7a5235);
+}
 .category-intro .button {
   flex-shrink: 0;
   white-space: nowrap;
